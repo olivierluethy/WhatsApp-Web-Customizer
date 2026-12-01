@@ -19,7 +19,9 @@ self.analytics.initAnalytics();
 //                           (first-run-theme-picker.js)
 chrome.runtime.onInstalled.addListener((details) => {
   if (details.reason === "install") {
-    chrome.storage.local.set({ first_run_pending: true, onboarding_pending: true });
+    // privacy_migrated_130: fresh installs already use the 1.3.0 privacy model,
+    // so a later update must not run the one-time privacy migration on them.
+    chrome.storage.local.set({ first_run_pending: true, onboarding_pending: true, privacy_migrated_130: true });
   }
 });
 
@@ -39,6 +41,65 @@ chrome.runtime.onInstalled.addListener(async () => {
     ]);
   } catch (err) {
     console.warn("[quick-reply] removal cleanup failed:", err && err.message);
+  }
+});
+
+// 1.3.0 settings migration (usage-data cleanup). Idempotent: every step only
+// acts when the old keys are still present, so re-running it is harmless.
+//   - "typing…" + "recording…" switches → one `hideActivity` switch
+//   - pin button / extra new-chat button removed → drop their keys
+//   - Privacy Mode is now the master switch for the blur options:
+//       * old blunt Privacy Mode on  → keep it on and blur everything it blurred
+//       * any blur option on, Privacy Mode off → turn Privacy Mode on so the
+//         user keeps seeing exactly what they configured
+//   - two removed animated backgrounds → clear the selection
+const REMOVED_ANIMATIONS = ["red_stapler_animated_gradient", "rose_lui_lava_lamp"];
+const BLUR_KEYS = ["blurNames", "blurPhotos", "blurMessages", "blurChatMessages"];
+
+async function migrateTo130() {
+  const s = await chrome.storage.local.get([
+    "hideTyping",
+    "hideRecording",
+    "pinButton",
+    "newChatButton",
+    "privacyMode",
+    "privacy_migrated_130",
+    "animated_background",
+    ...BLUR_KEYS,
+  ]);
+  const set = {};
+  const remove = [];
+
+  if ("hideTyping" in s || "hideRecording" in s) {
+    if (s.hideTyping || s.hideRecording) set.hideActivity = true;
+    remove.push("hideTyping", "hideRecording");
+  }
+  if ("pinButton" in s) remove.push("pinButton");
+  if ("newChatButton" in s) remove.push("newChatButton");
+
+  if (!s.privacy_migrated_130) {
+    if (s.privacyMode) {
+      BLUR_KEYS.forEach((k) => (set[k] = true));
+    } else if (BLUR_KEYS.some((k) => s[k])) {
+      set.privacyMode = true;
+      set.privacyModeEnabledAt = Date.now();
+    }
+    set.privacy_migrated_130 = true;
+  }
+
+  const anim = s.animated_background;
+  if (anim && REMOVED_ANIMATIONS.includes(anim.id)) remove.push("animated_background");
+
+  if (Object.keys(set).length) await chrome.storage.local.set(set);
+  if (remove.length) await chrome.storage.local.remove(remove);
+}
+
+chrome.runtime.onInstalled.addListener(async (details) => {
+  if (details.reason !== "update") return;
+  try {
+    await migrateTo130();
+  } catch (err) {
+    console.warn("[migrate 1.3.0] failed:", err && err.message);
   }
 });
 

@@ -1,1 +1,70 @@
-!function(){"use strict";const t=["hideTyping","hideRecording","pinButton","newChatButton"],e={hideTyping:"hide_typing",hideRecording:"hide_recording",pinButton:"pin_button",newChatButton:"new_chat_button"},n="wac-dynamic-features-style",o="data-wac-pin",i="wac-new-chat-btn";let r={};function c(t,e){try{window.track&&window.track(t,e||{})}catch(t){}}const a=`\n    .wac-pin-btn {\n      position: absolute; right: 48px; top: 50%; transform: translateY(-50%);\n      z-index: 50; opacity: 0; transition: opacity 0.15s ease;\n      width: 28px; height: 28px; border: none; border-radius: 50%;\n      background: rgba(0, 0, 0, 0.55); color: #fff; cursor: pointer;\n      font-size: 14px; line-height: 1; padding: 0;\n    }\n    /* Chat-list rows are already absolutely positioned by WhatsApp's virtual\n       list, so the button anchors to the row without us touching its layout. */\n    #pane-side [role="row"]:hover .wac-pin-btn { opacity: 1; }\n    .wac-pin-btn:hover { background: rgba(0, 0, 0, 0.8); }\n\n    #side { position: relative; }\n    #${i} {\n      position: absolute; top: 10px; right: 64px; z-index: 1000;\n      width: 36px; height: 36px; border: none; border-radius: 50%;\n      background: #00a884; color: #fff; cursor: pointer; font-size: 16px;\n      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);\n    }\n    #${i}:hover { filter: brightness(1.1); }\n  `;const s=/^(\S+\s+)?(is\s+)?typing[.…]*$/i,l=/^(\S+\s+)?(is\s+)?recording(\s+audio)?[.…]*$/i;let d=new Set;function u(){document.querySelectorAll('#pane-side [role="row"]').forEach(t=>{if(t.hasAttribute(o))return;t.setAttribute(o,"1");const e=document.createElement("button");e.className="wac-pin-btn",e.type="button",e.title="Pin / unpin chat",e.setAttribute("aria-label","Pin or unpin chat"),e.textContent="📌",e.addEventListener("click",e=>{e.stopPropagation(),e.preventDefault(),c("pin_button_clicked",{}),function(t){const e=t.querySelector('[role="gridcell"]')||t;e.dispatchEvent(new MouseEvent("contextmenu",{bubbles:!0,cancelable:!0,view:window})),setTimeout(()=>{const t=Array.from(document.querySelectorAll('[role="application"] li, [role="menu"] li, li[role="button"], div[role="button"]')).find(t=>/^(un)?pin chat$/i.test((t.textContent||"").trim()));t?t.click():document.dispatchEvent(new KeyboardEvent("keydown",{key:"Escape",bubbles:!0}))},100)}(t)}),t.appendChild(e)})}function h(){r.hideTyping||r.hideRecording?function(){const t=document.querySelectorAll('#main header span, #pane-side [role="row"] span'),e=new Set;t.forEach(t=>{const n=(t.textContent||"").trim();n&&(r.hideTyping&&s.test(n)||r.hideRecording&&l.test(n))&&(t.style.visibility="hidden",e.add(t))}),d.forEach(t=>{e.has(t)||(t.style.visibility="")}),d=e}():(d.forEach(t=>{t.style.visibility=""}),d=new Set),r.pinButton?u():(document.querySelectorAll(".wac-pin-btn").forEach(t=>t.remove()),document.querySelectorAll("["+o+"]").forEach(t=>t.removeAttribute(o))),r.newChatButton?function(){const t=document.getElementById("side");if(!t||document.getElementById(i))return;const e=document.createElement("button");e.id=i,e.type="button",e.title="Start new conversation",e.setAttribute("aria-label","Start new conversation"),e.textContent="✏️",e.addEventListener("click",t=>{t.preventDefault(),c("new_chat_button_clicked",{});const e=document.querySelector('[aria-label="New chat"], [title="New chat"], span[data-icon="new-chat-outline"], span[data-icon="new-chat"]'),n=e&&(e.closest('[role="button"], button, div[role="button"]')||e);n&&n.click()}),t.appendChild(e)}():function(){const t=document.getElementById(i);t&&t.remove()}()}let p=null,b=!1;function m(){b||(b=!0,requestAnimationFrame(()=>{b=!1,h()}))}function w(e){r=e||{},function(){if(document.getElementById(n))return;const t=document.createElement("style");t.id=n,t.textContent=a,(document.head||document.documentElement).appendChild(t)}(),function(){const e=t.some(t=>r[t]);e&&!p?(p=new MutationObserver(m),p.observe(document.body,{childList:!0,subtree:!0,characterData:!0})):!e&&p&&(p.disconnect(),p=null)}(),h()}chrome.storage.local.get(t,n=>{w(n),t.forEach(t=>{n[t]&&c(e[t]+"_active",{})})}),chrome.storage.onChanged.addListener((e,n)=>{"local"===n&&t.some(t=>t in e)&&chrome.storage.local.get(t,w)})}();
+// dynamic-features.js — "Hide activity status" on WhatsApp Web.
+//
+// 1.3.0: the former "typing…" and "recording audio…" switches (each ~3% of
+// active users) are merged into one `hideActivity` switch. The pin button and
+// the extra "new conversation" button (1.8% / 3.4% active, WhatsApp has its own
+// new-chat button) were removed; background.js migrates the old storage keys.
+(function () {
+  "use strict";
+
+  const KEY = "hideActivity";
+  const TYPING = /^(\S+\s+)?(is\s+)?typing[.…]*$/i;
+  const RECORDING = /^(\S+\s+)?(is\s+)?recording(\s+audio)?[.…]*$/i;
+
+  let enabled = false;
+  let hidden = new Set();
+  let observer = null;
+  let scheduled = false;
+
+  function track(event, props) {
+    try {
+      window.track && window.track(event, props || {});
+    } catch (e) {}
+  }
+
+  function apply() {
+    const next = new Set();
+    if (enabled) {
+      document.querySelectorAll('#main header span, #pane-side [role="row"] span').forEach((el) => {
+        const text = (el.textContent || "").trim();
+        if (text && (TYPING.test(text) || RECORDING.test(text))) {
+          el.style.visibility = "hidden";
+          next.add(el);
+        }
+      });
+    }
+    hidden.forEach((el) => {
+      if (!next.has(el)) el.style.visibility = "";
+    });
+    hidden = next;
+  }
+
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      apply();
+    });
+  }
+
+  function setEnabled(value) {
+    enabled = !!value;
+    if (enabled && !observer) {
+      observer = new MutationObserver(schedule);
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    } else if (!enabled && observer) {
+      observer.disconnect();
+      observer = null;
+    }
+    apply();
+  }
+
+  chrome.storage.local.get([KEY], (s) => {
+    setEnabled(s[KEY]);
+    if (s[KEY]) track("hide_activity_active", {});
+  });
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === "local" && changes[KEY]) setEnabled(changes[KEY].newValue);
+  });
+})();

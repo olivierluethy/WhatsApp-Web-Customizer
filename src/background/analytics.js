@@ -398,6 +398,11 @@
     // Inside a backoff window → skip this tick.
     if (state.nextAt && now < state.nextAt) return;
 
+    // Offline (typical right after browser start, before the network is up):
+    // don't attempt — that only burns a retry and reports a network_error.
+    // The 30 s alarm retries once the browser is back online.
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+
     var queue = await getQueue();
     if (queue.length === 0) return;
 
