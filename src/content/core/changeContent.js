@@ -153,7 +153,10 @@ function applyAll() {
     setBg(main, S.chatview);
   }
 
-  if (S.welcome) {
+  // The welcome screen only exists while no chat is open. Without this guard the
+  // size heuristic in findWelcomeSection() could pick another large <section>
+  // and hide all its children via data-wc-hide.
+  if (S.welcome && !main) {
     const section = findWelcomeSection();
     if (section) {
       ensureWelcomeStyle();

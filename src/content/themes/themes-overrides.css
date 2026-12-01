@@ -1120,5 +1120,6 @@ div.x1ecsr37 {
 }
 * {
   scrollbar-width: thin;
-  scrollbar-color: color-mix(in srgb, var(--wc-accent) 65%, transparent) transparent;
+  /* Theme's own "Scrollbar" colour (--wc-scroll) wins; accent is the fallback. */
+  scrollbar-color: var(--wc-scroll, color-mix(in srgb, var(--wc-accent) 65%, transparent)) transparent;
 }
