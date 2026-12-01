@@ -2,7 +2,7 @@
  *
  * Font twin of themes-manage.js. Powers fonts.html: uploading font files,
  * loading a font from a URL, creating/editing fonts, the Custom/Presets grids,
- * import validation + per-issue reporting, export, and the editor modal.
+ * import validation + per-issue reporting and the editor modal.
  *
  * Font entry: { id, name, author, source, font: { family, type, src, format, fallback } }
  *   type: "google" (loaded from Google Fonts by family name)
@@ -452,17 +452,9 @@
     }
   }
 
-  /* ── export ────────────────────────────────────────────────────────── */
-
-  function definitionOf(entry) {
-    const out = { name: entry.name, author: entry.author || "", font: {} };
-    out.font.family = entry.font.family;
-    out.font.type = entry.font.type;
-    if (entry.font.src) out.font.src = entry.font.src;
-    if (entry.font.format) out.font.format = entry.font.format;
-    if (entry.font.fallback) out.font.fallback = entry.font.fallback;
-    return out;
-  }
+  /* ── download helper (template) ──────────────────────────────────────
+   * Font export was removed in 1.3.0: 6 of ~2,200 active users used it in a
+   * 30-day export. The helper stays for the font template download. */
 
   function download(filename, data) {
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
@@ -474,16 +466,6 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
-
-  function exportAll() {
-    if (!customs.length) {
-      toast("No custom fonts to export.", "error");
-      return;
-    }
-    download("custom-fonts.json", customs.map(definitionOf));
-    track("font_exported", { mode: "all", count: customs.length });
-    toast(`Exported ${customs.length} font${customs.length === 1 ? "" : "s"}.`, "success");
   }
 
   /* ── card rendering ────────────────────────────────────────────────── */
@@ -557,20 +539,6 @@
       });
       actions.appendChild(edit);
 
-      const exp = document.createElement("button");
-      exp.className = "export";
-      exp.title = "Export this font";
-      exp.textContent = "↓";
-      exp.addEventListener("click", (e) => {
-        e.stopPropagation();
-        download(
-          (entry.name || entry.id).replace(/[^a-z0-9-_]+/gi, "_") + ".json",
-          definitionOf(entry)
-        );
-        track("font_exported", { mode: "single", count: 1 });
-      });
-      actions.appendChild(exp);
-
       const del = document.createElement("button");
       del.className = "delete";
       del.title = "Delete this font";
@@ -618,7 +586,6 @@
     const customsGrid = document.getElementById("customs-grid");
     const count = document.getElementById("custom-count");
     const empty = document.getElementById("fm-empty");
-    const exportAllBtn = document.getElementById("export-all-btn");
     const subtabCount = document.getElementById("fm-customs-count");
     if (!presetsGrid || !customsGrid) return;
 
@@ -632,11 +599,9 @@
     if (customs.length === 0) {
       customsGrid.style.display = "none";
       if (empty) empty.style.display = "";
-      if (exportAllBtn) exportAllBtn.disabled = true;
     } else {
       customsGrid.style.display = "";
       if (empty) empty.style.display = "none";
-      if (exportAllBtn) exportAllBtn.disabled = false;
       customs.forEach((f) => customsGrid.appendChild(renderCard(f)));
     }
     if (count) count.textContent = customs.length ? `${customs.length} font${customs.length === 1 ? "" : "s"}` : "";
@@ -940,7 +905,7 @@
     el.innerHTML = "";
     const p = document.createElement("p");
     p.textContent =
-      "There are three ways to add a font: upload a font file (.woff2/.woff/.ttf/.otf), load one from a direct URL, or create one from a Google Font by name. You can also drop a font-definition .json exported from here.";
+      "There are three ways to add a font: upload a font file (.woff2/.woff/.ttf/.otf), load one from a direct URL, or create one from a Google Font by name. You can also import a font-definition .json (see the template below).";
     el.appendChild(p);
 
     const table = document.createElement("table");
@@ -1081,9 +1046,7 @@
     });
     syncUrlBtn();
 
-    // Export all + header create.
-    const exportAllBtn = document.getElementById("export-all-btn");
-    if (exportAllBtn) exportAllBtn.addEventListener("click", exportAll);
+    // Header create.
     const createBtn = document.getElementById("create-font-btn");
     if (createBtn)
       createBtn.addEventListener("click", () =>

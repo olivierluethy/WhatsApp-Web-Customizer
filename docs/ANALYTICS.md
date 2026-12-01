@@ -139,6 +139,13 @@ After cutover, consumers should query the canonical name only. The PR that remov
   - `trigger` *(enum)* — `"toggle_change"` today. **Forward-looking**: reserved for future entry paths (`"keyboard_shortcut"`, `"command_palette"`); the property is here now so we don't have to backfill when those paths ship.
   - `session_duration_seconds` *(number, optional)* — present only when `enabled: false`. Time since the last toggle-on transition, in seconds. Spans real time (across popup sessions) via `chrome.storage.local["privacyModeEnabledAt"]`.
 
+#### Privacy fine-tuning and activity status (1.3.0)
+- **Model:** `privacyMode` is the master switch; `blurNames`, `blurPhotos`, `blurMessages`, `blurChatMessages` only choose what it blurs (defaults: names, photos, previews on; open-chat messages off).
+- `blur_names_toggled` / `blur_photos_toggled` / `blur_messages_toggled` / `blur_chat_messages_toggled` *(enabled: boolean)* — fine-tuning switch flipped in the popup.
+- `blur_*_active` — fired once per WhatsApp Web load for each blur option that is in effect. **Since 1.3.0 only while Privacy Mode is on** (before, each switch worked on its own), so these counts are not comparable across the 1.2 → 1.3 boundary.
+- `hide_activity_toggled` *(enabled: boolean)* / `hide_activity_active` — replace `hide_typing_*` and `hide_recording_*`, which were merged into one switch.
+- **Retired in 1.3.0:** `pin_button_toggled`, `pin_button_active`, `pin_button_clicked`, `new_chat_button_toggled`, `new_chat_button_active`, `new_chat_button_clicked`, `hide_typing_*`, `hide_recording_*`.
+
 ### Themes — popup side
 
 #### `theme_applied`
@@ -508,12 +515,8 @@ After cutover, consumers should query the canonical name only. The PR that remov
 
 **Stable `error_codes` enum (rejecting):** `unsupported_type`, `too_large`, `parse_error`, `not_object`, `missing_name`, `missing_font`, `missing_family`, `invalid_font_type`, `missing_src`, `empty_url`, `invalid_url`, `storage_error`.
 
-#### `font_exported`
-- **Q:** Are users moving fonts between machines / sharing them?
-- **Trigger:** User clicks Export on a custom font card or "Export All".
-- **Properties:**
-  - `mode` *(enum)* — `"single" | "all"`.
-  - `count` *(number)*.
+#### `font_exported` — retired in 1.3.0
+Font export was removed (6 users in a 30-day export). The event no longer fires.
 
 #### `font_template_downloaded`
 - **Q:** Are users using the font-definition template?

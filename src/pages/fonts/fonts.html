@@ -184,7 +184,6 @@
             }
             .theme-card .actions button:hover { transform: scale(1.1); }
             .theme-card .actions button.delete:hover { background: var(--danger-color); }
-            .theme-card .actions button.export:hover { background: var(--accent-color); }
             .theme-card .actions button.edit:hover { background: var(--accent-color); }
             .theme-card .actions button.dup:hover  { background: var(--accent-color); }
             .theme-card.active::after {
@@ -368,7 +367,8 @@
             .editor-footer .footer-status { color: var(--danger-hover); font-size: 13px; flex: 1; }
             .editor-footer .footer-actions { display: flex; gap: 8px; }
         </style>
-    </head>
+        <script src="../../shared/i18n.js"></script>
+</head>
 
     <body>
         <div class="page">
@@ -460,7 +460,6 @@
                             <h2>Custom Fonts</h2>
                             <div class="library-count" id="custom-count"></div>
                         </div>
-                        <button class="secondary" id="export-all-btn">Export All</button>
                     </div>
                     <div class="grid" id="customs-grid"></div>
 

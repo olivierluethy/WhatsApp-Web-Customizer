@@ -97,17 +97,19 @@
       "font-size:18px;line-height:1;color:#00a884;font-weight:700;margin-bottom:4px";
 
     const title = document.createElement("div");
-    title.textContent = "Customize WhatsApp here →";
+    title.textContent = (globalThis.WAC_T || String)("Customize WhatsApp here →");
     title.style.cssText = "font-weight:600;margin-bottom:3px";
 
     const body = document.createElement("div");
     body.textContent =
-      "Click the extension icon in your toolbar to change themes, fonts and backgrounds.";
+      (globalThis.WAC_T || String)(
+        "Click the extension icon in your toolbar to change themes, fonts and backgrounds."
+      );
     body.style.cssText = "color:#aebac1";
 
     const close = document.createElement("button");
     close.type = "button";
-    close.setAttribute("aria-label", "Dismiss");
+    close.setAttribute("aria-label", (globalThis.WAC_T || String)("Dismiss"));
     close.textContent = "✕";
     close.style.cssText = [
       "position:absolute",

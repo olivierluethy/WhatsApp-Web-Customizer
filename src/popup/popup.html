@@ -980,8 +980,12 @@
                 padding: 4px 6px;
             }
             .save-nudge .save-nudge-actions .btn-link:hover { color: var(--wa-text); }
+            .privacy-details { padding-left: 0.25rem; }
+            .privacy-details summary { cursor: pointer; }
+            .privacy-details.is-disabled .form-check { opacity: 0.5; }
         </style>
-    </head>
+        <script src="../shared/i18n.js"></script>
+</head>
 
     <body class="d-flex flex-column">
         <!-- Header -->
@@ -1058,53 +1062,38 @@
                             <label class="form-check-label" for="archived">Show Archived</label>
                         </div>
 
+                        <!-- 1.3.0: one Privacy Mode master switch; the blur options
+                             only fine-tune what it hides. Pin / new-chat buttons
+                             were removed (1.8% / 3.4% active users). -->
                         <h2 class="section-label mt-4 mb-2">Privacy</h2>
                         <div class="form-check form-switch mb-2">
                             <input class="form-check-input" type="checkbox" id="privacyMode" />
                             <label class="form-check-label" for="privacyMode">
-                                Privacy Mode (blur message previews)
+                                Privacy Mode (hover to reveal)
                             </label>
                         </div>
-
-                        <h2 class="section-label mt-4 mb-2">Privacy Mode</h2>
+                        <details id="privacy-details" class="privacy-details mb-2">
+                            <summary class="small text-secondary">Choose what gets blurred</summary>
+                            <div class="form-check form-switch mb-2 mt-2">
+                                <input class="form-check-input" type="checkbox" id="blurNames" />
+                                <label class="form-check-label" for="blurNames">Contact names</label>
+                            </div>
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="blurPhotos" />
+                                <label class="form-check-label" for="blurPhotos">Profile photos</label>
+                            </div>
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="blurMessages" />
+                                <label class="form-check-label" for="blurMessages">Chat-list previews</label>
+                            </div>
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="blurChatMessages" />
+                                <label class="form-check-label" for="blurChatMessages">Messages in the open chat</label>
+                            </div>
+                        </details>
                         <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="blurNames" />
-                            <label class="form-check-label" for="blurNames">Blur contact names</label>
-                        </div>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="blurPhotos" />
-                            <label class="form-check-label" for="blurPhotos">Blur contact photos</label>
-                        </div>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="blurMessages" />
-                            <label class="form-check-label" for="blurMessages">Blur chat-list previews</label>
-                        </div>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="blurChatMessages" />
-                            <label class="form-check-label" for="blurChatMessages">Blur conversation messages</label>
-                        </div>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="hideTyping" />
-                            <label class="form-check-label" for="hideTyping">Hide “typing…” status</label>
-                        </div>
-
-                        <!-- Advanced: the lowest-reach toggle (hide_recording,
-                             3.3%) lives under its own divider so it doesn't clutter
-                             the main privacy list. Kept, not removed. -->
-                        <h2 class="section-label mt-4 mb-2">Advanced</h2>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="hideRecording" />
-                            <label class="form-check-label" for="hideRecording">Hide “recording audio…” status</label>
-                        </div>
-
-                        <h2 class="section-label mt-4 mb-2">Additional Buttons</h2>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="pinButton" />
-                            <label class="form-check-label" for="pinButton">Pin button on chat rows</label>
-                        </div>
-                        <div class="form-check form-switch mb-2">
-                            <input class="form-check-input" type="checkbox" id="newChatButton" />
-                            <label class="form-check-label" for="newChatButton">New conversation button</label>
+                            <input class="form-check-input" type="checkbox" id="hideActivity" />
+                            <label class="form-check-label" for="hideActivity">Hide “typing…” and “recording…” status</label>
                         </div>
                     </section>
 

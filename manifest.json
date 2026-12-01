@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "WhatsApp Web Customizer – Themes, Fonts, Backgrounds & Privacy",
-  "version": "1.2.0",
-  "description": "Customize WhatsApp Web: themes, fonts, backgrounds, font size, and privacy blur — blur names, previews & photos. Open source.",
+  "name": "__MSG_appName__",
+  "version": "1.3.0",
+  "description": "__MSG_appDesc__",
+  "default_locale": "en",
   "permissions": [
     "storage",
     "unlimitedStorage",
@@ -15,7 +16,7 @@
   ],
   "action": {
     "default_popup": "src/popup/popup.html",
-    "default_title": "WhatsApp Web Customizer"
+    "default_title": "__MSG_actionTitle__"
   },
   "background": {
     "service_worker": "src/background/background.js"
@@ -35,6 +36,7 @@
         "https://web.whatsapp.com/"
       ],
       "js": [
+        "src/shared/i18n.js",
         "src/shared/track.js",
         "src/content/core/changeContent.js",
         "src/shared/themes-presets.js",

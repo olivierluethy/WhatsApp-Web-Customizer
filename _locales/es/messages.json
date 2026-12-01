@@ -1,0 +1,1004 @@
+{
+  "appName": {
+    "message": "WhatsApp Web Customizer – Temas, fuentes, fondos y privacidad"
+  },
+  "appDesc": {
+    "message": "Personaliza WhatsApp Web: temas, fuentes, fondos, tamaño de letra y desenfoque de privacidad para nombres, vistas previas y fotos. Código abierto."
+  },
+  "actionTitle": {
+    "message": "WhatsApp Web Customizer"
+  },
+  "t_4b058728": {
+    "message": "Ajustes"
+  },
+  "t_1336b4d6": {
+    "message": "Abrir ajustes"
+  },
+  "t_58e096de": {
+    "message": "Acerca de"
+  },
+  "t_5a05d9b5": {
+    "message": "Pantalla"
+  },
+  "t_28c5024a": {
+    "message": "Fondos"
+  },
+  "t_bf419633": {
+    "message": "Temas"
+  },
+  "t_3fd13a2c": {
+    "message": "Tipografía"
+  },
+  "t_4cb08905": {
+    "message": "Visibilidad"
+  },
+  "t_c42fcdbe": {
+    "message": "Mostrar Estados"
+  },
+  "t_f56a3c5c": {
+    "message": "Mostrar Canales"
+  },
+  "t_f57d273d": {
+    "message": "Mostrar Comunidades"
+  },
+  "t_a5bd055d": {
+    "message": "Lista de chats"
+  },
+  "t_87d846f9": {
+    "message": "Mostrar chats bloqueados"
+  },
+  "t_616c6e0a": {
+    "message": "Mostrar archivados"
+  },
+  "t_ebfa87e7": {
+    "message": "Privacidad"
+  },
+  "t_60077919": {
+    "message": "Modo privacidad (pasa el cursor para ver)"
+  },
+  "t_f107c4eb": {
+    "message": "Elige qué se desenfoca"
+  },
+  "t_eac91313": {
+    "message": "Nombres de contactos"
+  },
+  "t_97266953": {
+    "message": "Fotos de perfil"
+  },
+  "t_722044ef": {
+    "message": "Vistas previas de la lista de chats"
+  },
+  "t_3699d14d": {
+    "message": "Mensajes del chat abierto"
+  },
+  "t_376e387e": {
+    "message": "Ocultar «escribiendo…» y «grabando…»"
+  },
+  "t_18a43c5b": {
+    "message": "Estáticos"
+  },
+  "t_c17999dc": {
+    "message": "Animados"
+  },
+  "t_8b242db1": {
+    "message": "Nuevo"
+  },
+  "t_0f0742be": {
+    "message": "✨ Prueba los fondos"
+  },
+  "t_96c63e9c": {
+    "message": "— fondos en movimiento detrás de tus chats."
+  },
+  "t_0e4e9f5a": {
+    "message": "Ver"
+  },
+  "t_18ba157c": {
+    "message": "Cerrar aviso"
+  },
+  "t_fc3121d8": {
+    "message": "Zonas de fondo"
+  },
+  "t_c150f03c": {
+    "message": "Cada recuadro controla una parte de WhatsApp Web. Haz clic en uno para elegir su imagen."
+  },
+  "t_3935d531": {
+    "message": "Elegir fondo de la conversación"
+  },
+  "t_645300ec": {
+    "message": "Conversación"
+  },
+  "t_759bf05d": {
+    "message": "Detrás de la conversación abierta"
+  },
+  "t_c2ae21e1": {
+    "message": "Toca para cambiar"
+  },
+  "t_b8b3929a": {
+    "message": "Elegir fondo de la lista de chats"
+  },
+  "t_2590b93d": {
+    "message": "Lista de chats"
+  },
+  "t_3f9b42ee": {
+    "message": "Barra lateral con todas las conversaciones"
+  },
+  "t_21ec023e": {
+    "message": "Elegir fondo de la barra de navegación"
+  },
+  "t_7d7cf0b5": {
+    "message": "Barra de navegación"
+  },
+  "t_04fe24ff": {
+    "message": "Columna fina de iconos a la izquierda"
+  },
+  "t_942d1afc": {
+    "message": "Elegir fondo de la pantalla de bienvenida"
+  },
+  "t_c3c41b8d": {
+    "message": "Pantalla de bienvenida"
+  },
+  "t_ecfa1cbe": {
+    "message": "Antes de abrir un chat"
+  },
+  "t_7db0a16d": {
+    "message": "Pantalla de bienvenida"
+  },
+  "t_6836d247": {
+    "message": "Ocultar la tarjeta de descarga y los atajos de WhatsApp"
+  },
+  "t_be8adcd9": {
+    "message": "Posición del texto de bienvenida"
+  },
+  "t_099b73dc": {
+    "message": "Arriba"
+  },
+  "t_4b9fbea4": {
+    "message": "Centro"
+  },
+  "t_22b5f34a": {
+    "message": "Abajo"
+  },
+  "t_3c2dfe59": {
+    "message": "Oculto"
+  },
+  "t_9c1b2739": {
+    "message": "Fondos animados"
+  },
+  "t_beb5bad9": {
+    "message": "Elige una animación para mostrar detrás de WhatsApp Web. Solo se reproduce una a la vez."
+  },
+  "t_990de47d": {
+    "message": "Crear"
+  },
+  "t_9bf513fe": {
+    "message": "Administrar"
+  },
+  "t_40f9e16e": {
+    "message": "Volver al tema original de WhatsApp"
+  },
+  "t_06c0cd37": {
+    "message": "↺ Restablecer"
+  },
+  "t_190485cd": {
+    "message": "Pasa el cursor sobre"
+  },
+  "t_61c9abb7": {
+    "message": "un tema para verlo en vivo en WhatsApp;"
+  },
+  "t_5c7ea86f": {
+    "message": "haz clic"
+  },
+  "t_7bb3fe59": {
+    "message": "para aplicarlo. Usa"
+  },
+  "t_9c3a0011": {
+    "message": "para importar los tuyos, o"
+  },
+  "t_8ce21043": {
+    "message": "para volver al diseño original de WhatsApp en cualquier momento."
+  },
+  "t_90f56798": {
+    "message": "¿Encontraste un estilo que te gusta?"
+  },
+  "t_5007f704": {
+    "message": "Guárdalo como tema propio para tenerlo a un toque la próxima vez."
+  },
+  "t_aa7f9dff": {
+    "message": "¿No te convence el estilo?"
+  },
+  "t_af0927da": {
+    "message": "Guarda primero un punto de partida o explora los temas predefinidos: tu próximo estilo está a un toque."
+  },
+  "t_9af823f1": {
+    "message": "Guardar este tema"
+  },
+  "t_265915f3": {
+    "message": "Cerrar"
+  },
+  "t_5a9b5765": {
+    "message": "Cerrar aviso"
+  },
+  "t_e8511c37": {
+    "message": "Predefinidos"
+  },
+  "t_9525b78e": {
+    "message": "Propios"
+  },
+  "t_c91eb13e": {
+    "message": "Predefinido"
+  },
+  "t_e81049fc": {
+    "message": "Nuevo tema"
+  },
+  "t_96005617": {
+    "message": "Aún no tienes temas propios"
+  },
+  "t_090dbd84": {
+    "message": "Crea tu primer tema para hacer WhatsApp Web a tu gusto."
+  },
+  "t_65b6e90f": {
+    "message": "Crea tu primer tema"
+  },
+  "t_693b33a0": {
+    "message": "Fuente"
+  },
+  "t_3c0d4240": {
+    "message": "Administrar fuentes"
+  },
+  "t_0215fa54": {
+    "message": "Volver a la fuente original de WhatsApp"
+  },
+  "t_666ec477": {
+    "message": "una fuente para verla en vivo en WhatsApp;"
+  },
+  "t_8ab22b4f": {
+    "message": "para aplicarla. Usa «Administrar fuentes» para subir la tuya o cargarla desde una URL, o"
+  },
+  "t_3248ef01": {
+    "message": "Tamaño de letra"
+  },
+  "t_2636ceeb": {
+    "message": "Haz el texto de WhatsApp Web más grande o más pequeño"
+  },
+  "t_0ac8a560": {
+    "message": "Restablecer"
+  },
+  "t_14205a4a": {
+    "message": "Nueva fuente"
+  },
+  "t_01ab6fad": {
+    "message": "Aún no tienes fuentes propias"
+  },
+  "t_80f3e9ea": {
+    "message": "Sube una fuente, cárgala desde una URL o créala a partir de una Google Font."
+  },
+  "t_8d85f12a": {
+    "message": "Añade tu primera fuente"
+  },
+  "t_7b5fea5e": {
+    "message": "Proyecto"
+  },
+  "t_9183833d": {
+    "message": "WhatsApp Web Customizer es de código abierto. Se aceptan issues y pull requests."
+  },
+  "t_857ad375": {
+    "message": "Ver el código de este proyecto en GitHub"
+  },
+  "t_0cd01646": {
+    "message": "Únete a nuestro servidor de Discord"
+  },
+  "t_3055fe22": {
+    "message": "Comentarios"
+  },
+  "t_842d9929": {
+    "message": "Informar de un error"
+  },
+  "t_53739778": {
+    "message": "Sugerir una función"
+  },
+  "t_a0f76e70": {
+    "message": "Vista previa pendiente"
+  },
+  "t_573d5c21": {
+    "message": "Vista previa:"
+  },
+  "t_f57c89d7": {
+    "message": "tienes una vista previa sin guardar"
+  },
+  "t_643d2a3e": {
+    "message": "Aplicar ambos"
+  },
+  "t_a5822da3": {
+    "message": "Deshacer"
+  },
+  "t_ca77bbdb": {
+    "message": "Aplicar"
+  },
+  "t_94579c38": {
+    "message": "Elegir imagen"
+  },
+  "t_aa3b30bc": {
+    "message": "Administrar imágenes"
+  },
+  "t_4d2d5d68": {
+    "message": "Guardar"
+  },
+  "t_74119e7f": {
+    "message": "Guardando…"
+  },
+  "t_24a02503": {
+    "message": "Sin imagen"
+  },
+  "t_304ff7fb": {
+    "message": "Ninguno"
+  },
+  "t_35afca3b": {
+    "message": "Cancelar"
+  },
+  "t_dbe9b7e2": {
+    "message": "Elige tu estilo"
+  },
+  "t_9d12c900": {
+    "message": "Un toque aplica un tema a WhatsApp Web. Puedes cambiarlo o quitarlo cuando quieras."
+  },
+  "t_cd86acc3": {
+    "message": "Cerrar"
+  },
+  "t_7bfa4a05": {
+    "message": "Quizás más tarde"
+  },
+  "t_697496a1": {
+    "message": "Quitar fondo animado"
+  },
+  "t_05fc4466": {
+    "message": "Desactivar animaciones"
+  },
+  "t_ad7b7453": {
+    "message": "Incluido"
+  },
+  "t_cc897c77": {
+    "message": "Elige primero una imagen y luego toca Guardar."
+  },
+  "t_548b6b6d": {
+    "message": "No se pudo cargar esa imagen: el sitio bloqueó el acceso. Súbela desde tu dispositivo en «Administrar imágenes»."
+  },
+  "t_854d8963": {
+    "message": "No queda espacio para fondos. Elimina una imagen y vuelve a intentarlo."
+  },
+  "t_14c0deb0": {
+    "message": "Ese enlace no lleva a una imagen. Prueba con otro."
+  },
+  "t_ce076161": {
+    "message": "No se pudo descargar esa imagen (el servidor devolvió un error). Prueba con otra."
+  },
+  "t_73098c0c": {
+    "message": "No se pudo poner ese fondo. Prueba con otra imagen."
+  },
+  "t_fc3af60b": {
+    "message": "WhatsApp Customizer — Ajustes"
+  },
+  "t_76291467": {
+    "message": "Sobre los datos de uso"
+  },
+  "t_2cfab10d": {
+    "message": "Esta extensión envía estadísticas de uso anónimas para saber qué funciones importan y cuáles retirar. Los eventos se envían a PostHog en servidores de la UE ("
+  },
+  "t_ac8466b1": {
+    "message": ") mediante HTTPS. La geolocalización por IP está desactivada en el proyecto y tu IP no se guarda con tus eventos."
+  },
+  "t_fe5bd428": {
+    "message": "Se recopila"
+  },
+  "t_b9c804f7": {
+    "message": "Qué funciones de personalización usas (nombre del evento + metadatos por categoría)"
+  },
+  "t_3b556880": {
+    "message": "Recuentos (p. ej., número de temas propios guardados)"
+  },
+  "t_7ed95d9c": {
+    "message": "Versión de la extensión e idioma del navegador"
+  },
+  "t_38e8713f": {
+    "message": "El ID anónimo de abajo"
+  },
+  "t_d7087ca6": {
+    "message": "Nunca se recopila"
+  },
+  "t_bc457d8e": {
+    "message": "Mensajes o cualquier cosa que escribas en WhatsApp"
+  },
+  "t_7d19bb9f": {
+    "message": "Nombres de contactos, números de teléfono, fotos de perfil"
+  },
+  "t_80e953f8": {
+    "message": "Nombres de grupos o listas de miembros"
+  },
+  "t_83650ce3": {
+    "message": "Búsquedas o títulos de chats"
+  },
+  "t_9799407c": {
+    "message": "Tu ID anónimo"
+  },
+  "t_ce7194f6": {
+    "message": "Este ID aleatorio se genera en tu equipo y es el único identificador de tus eventos. Inclúyelo en las solicitudes de borrado para que podamos eliminar tus datos (RGPD / LPD suiza: derecho de supresión)."
+  },
+  "t_658f3664": {
+    "message": "Copiar"
+  },
+  "t_8dc21305": {
+    "message": "Copiado"
+  },
+  "t_37cb16ff": {
+    "message": "Política de privacidad"
+  },
+  "t_c34b4d88": {
+    "message": "Todos los detalles:"
+  },
+  "t_0f6700df": {
+    "message": "política de privacidad"
+  },
+  "t_a90bc229": {
+    "message": "WhatsApp Customizer – Imágenes"
+  },
+  "t_f950d2fd": {
+    "message": "Administrador de imágenes"
+  },
+  "t_fa5ba024": {
+    "message": "Sube, añade por URL y administra los fondos de WhatsApp Web Customizer."
+  },
+  "t_ec9ca41e": {
+    "message": "Subir desde el dispositivo"
+  },
+  "t_3f925681": {
+    "message": "Suelta imágenes aquí o"
+  },
+  "t_b4e66d96": {
+    "message": "haz clic para buscar"
+  },
+  "t_62dd395f": {
+    "message": "JPG, PNG, WEBP, GIF — hasta 8 MB cada una"
+  },
+  "t_ee44e5ed": {
+    "message": "Añadir por URL"
+  },
+  "t_9dc3aa14": {
+    "message": "Añadir"
+  },
+  "t_05223031": {
+    "message": "Añadido."
+  },
+  "t_27ad7c16": {
+    "message": "Pegar del portapapeles"
+  },
+  "t_cb87aa61": {
+    "message": "Biblioteca de imágenes"
+  },
+  "t_75afe364": {
+    "message": "Todas"
+  },
+  "t_69823207": {
+    "message": "Predefinidas"
+  },
+  "t_3a7edf2d": {
+    "message": "Subidas"
+  },
+  "t_d5cc8008": {
+    "message": "Desde URL"
+  },
+  "t_bfce9925": {
+    "message": "Desactivadas"
+  },
+  "t_547f2b37": {
+    "message": "Eliminar esta imagen"
+  },
+  "t_0ff87f71": {
+    "message": "Restaurar"
+  },
+  "t_5a637736": {
+    "message": "Restaurar esta imagen"
+  },
+  "t_950aed7a": {
+    "message": "Aún no hay imágenes en esta vista."
+  },
+  "t_9c425d0c": {
+    "message": "Imagen oculta. Usa el filtro «Desactivadas» para restaurarla."
+  },
+  "t_0d6b88cb": {
+    "message": "Imagen eliminada."
+  },
+  "t_680d0932": {
+    "message": "Imagen restaurada."
+  },
+  "t_16000ab5": {
+    "message": "Procesando imagen del portapapeles…"
+  },
+  "t_902b51b7": {
+    "message": "URL pegada desde el portapapeles."
+  },
+  "t_b5a79a92": {
+    "message": "No hay ninguna imagen válida en el portapapeles."
+  },
+  "t_c5f1e7a8": {
+    "message": "Acceso al portapapeles denegado o no compatible."
+  },
+  "t_b76da54a": {
+    "message": "Introduce la URL de una imagen."
+  },
+  "t_90761e1a": {
+    "message": "Eso no parece una URL válida."
+  },
+  "t_d5fa24df": {
+    "message": "Solo se admiten URLs http(s)."
+  },
+  "t_86e014ba": {
+    "message": "No se pudo obtener la imagen."
+  },
+  "t_ede96743": {
+    "message": "Algunos sitios bloquean las descargas. Guarda la imagen y súbela desde tu dispositivo."
+  },
+  "t_75481cb3": {
+    "message": "No se pudo leer el archivo."
+  },
+  "t_0576ac4b": {
+    "message": "Redirigiendo…"
+  },
+  "t_3e279b0b": {
+    "message": "WhatsApp Customizer – Fuentes"
+  },
+  "t_92c9940f": {
+    "message": "Administrador de fuentes"
+  },
+  "t_39bb5ae5": {
+    "message": "Sube, importa, crea y cambia entre fuentes propias para WhatsApp Web."
+  },
+  "t_1961d4ef": {
+    "message": "+ Crear fuente"
+  },
+  "t_4d8655ba": {
+    "message": "+ Crear"
+  },
+  "t_c84668ba": {
+    "message": "Subir archivos de fuente"
+  },
+  "t_1459476d": {
+    "message": "Suelta archivos de fuente aquí o"
+  },
+  "t_dea771e5": {
+    "message": ".woff2, .woff, .ttf, .otf — hasta 5 MB cada uno (o un .json de definición de fuente)"
+  },
+  "t_bd390d29": {
+    "message": "Descargar plantilla"
+  },
+  "t_cec5a89e": {
+    "message": "Plantilla descargada."
+  },
+  "t_280762dc": {
+    "message": "Un JSON de definición de fuente listo para editar."
+  },
+  "t_0944f3aa": {
+    "message": "¿Qué puedo añadir aquí?"
+  },
+  "t_d5780dbe": {
+    "message": "Cargar desde URL"
+  },
+  "t_aedfdc23": {
+    "message": "Nombre visible (opcional)"
+  },
+  "t_90b94023": {
+    "message": "Pega un enlace directo a un archivo de fuente (que termine en"
+  },
+  "t_29d7a2d8": {
+    "message": ", o"
+  },
+  "t_d9381736": {
+    "message": "), por ejemplo una URL de"
+  },
+  "t_1c7845e5": {
+    "message": "de Google Fonts. La fuente se carga desde esa URL cada vez que abres WhatsApp Web. ¿No tienes un enlace? Usa"
+  },
+  "t_826f7f7c": {
+    "message": "Subir"
+  },
+  "t_60347664": {
+    "message": "arriba para añadir un archivo de fuente desde tu ordenador."
+  },
+  "t_ad582718": {
+    "message": "Fuentes propias"
+  },
+  "t_d489f708": {
+    "message": "Sube un archivo de fuente, cárgalo desde una URL o créalo a partir de una Google Font."
+  },
+  "t_8982f2c8": {
+    "message": "Subir una fuente"
+  },
+  "t_883a8808": {
+    "message": "Fuentes predefinidas"
+  },
+  "t_bfb705af": {
+    "message": "Integradas — no se pueden eliminar"
+  },
+  "t_1b13008e": {
+    "message": "Crear fuente"
+  },
+  "t_57990c6a": {
+    "message": "Editar fuente"
+  },
+  "t_24746aec": {
+    "message": "Cerrar editor"
+  },
+  "t_0fe07306": {
+    "message": "Nombre"
+  },
+  "t_9f906874": {
+    "message": "Mi fuente"
+  },
+  "t_fd4d24fc": {
+    "message": "p. ej. Roboto"
+  },
+  "t_4d68b1c4": {
+    "message": "Para una Google Font, escribe su nombre exacto (p. ej. «Open Sans»). Se carga automáticamente desde Google Fonts."
+  },
+  "t_5e8479db": {
+    "message": "Alternativa"
+  },
+  "t_a4bb83fe": {
+    "message": "Sans serif"
+  },
+  "t_a8216216": {
+    "message": "Serif"
+  },
+  "t_ea8c5a04": {
+    "message": "Monoespaciada"
+  },
+  "t_fdda4cf7": {
+    "message": "Vista previa"
+  },
+  "t_f5b3839d": {
+    "message": "El veloz murciélago hindú comía feliz cardillo y kiwi — 1234567890"
+  },
+  "t_9c5a5921": {
+    "message": "Duplicar como propio"
+  },
+  "t_de5023ac": {
+    "message": "Editar esta fuente"
+  },
+  "t_2905c1c3": {
+    "message": "Eliminar esta fuente"
+  },
+  "t_da4f1f09": {
+    "message": "Fuente eliminada."
+  },
+  "t_d34e3b73": {
+    "message": "Fuente actualizada."
+  },
+  "t_2a8b2eda": {
+    "message": "Fuente creada."
+  },
+  "t_e5d057a1": {
+    "message": "Fuente no encontrada."
+  },
+  "t_ec7a8126": {
+    "message": "Archivo subido (integrado)"
+  },
+  "t_d21614a1": {
+    "message": "Cargada desde URL"
+  },
+  "t_1bb6f30e": {
+    "message": "La fuente está guardada en la extensión. Aquí puedes cambiarle el nombre o la alternativa."
+  },
+  "t_c813a70f": {
+    "message": "El nombre es obligatorio."
+  },
+  "t_a3001566": {
+    "message": "El nombre debe tener 40 caracteres como máximo."
+  },
+  "t_48acaa6f": {
+    "message": "Escribe el nombre de la Google Font."
+  },
+  "t_75e6a66b": {
+    "message": "Hace falta el nombre de la fuente."
+  },
+  "t_0896a66a": {
+    "message": "Ya hay otra fuente con este nombre."
+  },
+  "t_3a525612": {
+    "message": "El almacenamiento está lleno. Elimina algunas fuentes y vuelve a intentarlo."
+  },
+  "t_63344f06": {
+    "message": "No se pudo guardar. Inténtalo de nuevo."
+  },
+  "t_8e9f9986": {
+    "message": "No se pudo leer el archivo."
+  },
+  "t_eea4283e": {
+    "message": "Este archivo no es un JSON válido."
+  },
+  "t_a741cbb0": {
+    "message": "Ábrelo en un editor de texto y revisa si faltan comas o comillas."
+  },
+  "t_5626d17a": {
+    "message": "No se pudo guardar la fuente."
+  },
+  "t_debb3837": {
+    "message": "Puede que el almacenamiento esté lleno: elimina una fuente propia y vuelve a intentarlo."
+  },
+  "t_7ffa6aa4": {
+    "message": "Tipo de archivo no compatible."
+  },
+  "t_e2e2517c": {
+    "message": "Sube un archivo de fuente .woff2, .woff, .ttf u .otf (o un .json de definición de fuente)."
+  },
+  "t_525bdd5b": {
+    "message": "El archivo supera los 5 MB."
+  },
+  "t_dd5627d6": {
+    "message": "La mayoría de las fuentes web pesan menos de 1 MB: prueba una versión .woff2."
+  },
+  "t_9ae828e2": {
+    "message": "No se pudo añadir: revisa los problemas de abajo."
+  },
+  "t_0d3e81a2": {
+    "message": "No se pudo importar: revisa los problemas de abajo."
+  },
+  "t_5a060305": {
+    "message": "Error al importar. Mira los detalles abajo."
+  },
+  "t_d13a23cd": {
+    "message": "Introduce primero una URL."
+  },
+  "t_d5fdca60": {
+    "message": "No se pudo guardar: puede que el almacenamiento esté lleno."
+  },
+  "t_ab973049": {
+    "message": "WhatsApp Customizer – Temas"
+  },
+  "t_ad3975f5": {
+    "message": "Administrador de temas"
+  },
+  "t_52d3f0b1": {
+    "message": "Crea, importa, administra y cambia entre temas propios para WhatsApp Web."
+  },
+  "t_dd1e48f7": {
+    "message": "+ Crear tema"
+  },
+  "t_1d836ada": {
+    "message": "Importar desde archivo"
+  },
+  "t_cbe68b09": {
+    "message": "Suelta aquí un archivo JSON de tema o"
+  },
+  "t_fd1f97cb": {
+    "message": "Un tema o una lista de temas — hasta 1 MB"
+  },
+  "t_ce3caf37": {
+    "message": "Un JSON de tema listo para editar."
+  },
+  "t_1a5569bb": {
+    "message": "¿Cómo es un archivo de tema?"
+  },
+  "t_6cc0b665": {
+    "message": "Importar desde URL"
+  },
+  "t_533a3183": {
+    "message": "Obtener"
+  },
+  "t_a8b6be89": {
+    "message": "Obteniendo…"
+  },
+  "t_72067ae8": {
+    "message": "Temas propios"
+  },
+  "t_79fb5990": {
+    "message": "Exportar todo"
+  },
+  "t_85dd1874": {
+    "message": "Crea tu primer tema o importa uno desde un archivo JSON."
+  },
+  "t_2e7bb672": {
+    "message": "Importar un tema"
+  },
+  "t_3d5a65b8": {
+    "message": "Temas predefinidos"
+  },
+  "t_73759328": {
+    "message": "Crear tema"
+  },
+  "t_dc775b0e": {
+    "message": "Mi tema"
+  },
+  "t_3228be42": {
+    "message": "Mostrar nombres de variables CSS (avanzado)"
+  },
+  "t_25bb4ed1": {
+    "message": "Colores"
+  },
+  "t_3e142d5e": {
+    "message": "Texto"
+  },
+  "t_213d9263": {
+    "message": "Burbujas de mensaje"
+  },
+  "t_f8aa070c": {
+    "message": "Fondo principal"
+  },
+  "t_44042b6f": {
+    "message": "Pantallas de carga"
+  },
+  "t_6e38ff95": {
+    "message": "Otros"
+  },
+  "t_dcb3a5b0": {
+    "message": "Usar el mismo color en todos los fondos principales"
+  },
+  "t_25cd7546": {
+    "message": "Usar el mismo color en todas las pantallas de carga"
+  },
+  "t_1ccc9edf": {
+    "message": "Color base"
+  },
+  "t_51fadaa5": {
+    "message": "Invertir"
+  },
+  "t_56fbec94": {
+    "message": "Sólido"
+  },
+  "t_de1f0406": {
+    "message": "Opacidad"
+  },
+  "t_0bcc6aef": {
+    "message": "Opacidad en el extremo visible"
+  },
+  "t_bdd38434": {
+    "message": "Elegir un color"
+  },
+  "t_ba4f6530": {
+    "message": "Texto de enlaces"
+  },
+  "t_1ea06388": {
+    "message": "Texto destacado"
+  },
+  "t_39ebf89e": {
+    "message": "Texto del cuadro de escritura"
+  },
+  "t_fe88e6ba": {
+    "message": "Color de confirmación de lectura"
+  },
+  "t_ca232c49": {
+    "message": "Burbuja recibida"
+  },
+  "t_2e8a7be3": {
+    "message": "Burbuja enviada"
+  },
+  "t_8edc6a08": {
+    "message": "Fondo principal (base)"
+  },
+  "t_2f32d09a": {
+    "message": "Barra de desplazamiento"
+  },
+  "t_0c98b5c8": {
+    "message": "Fondo — arriba"
+  },
+  "t_55a340fd": {
+    "message": "Fondo — abajo"
+  },
+  "t_2b6df602": {
+    "message": "Fondo — diagonal"
+  },
+  "t_91129024": {
+    "message": "Fondo — diagonal (alt.)"
+  },
+  "t_a7805b5b": {
+    "message": "Pantalla de carga (grande)"
+  },
+  "t_0d3c5f59": {
+    "message": "Pantalla de carga (lateral)"
+  },
+  "t_fe245bab": {
+    "message": "Chats cargando"
+  },
+  "t_6a0f7d93": {
+    "message": "Chats cargando (alt.)"
+  },
+  "t_dd8780e5": {
+    "message": "Chats cargando (arriba)"
+  },
+  "t_8aa06df6": {
+    "message": "Editar este tema"
+  },
+  "t_462e1923": {
+    "message": "Eliminar este tema"
+  },
+  "t_cfac21e8": {
+    "message": "Exportar este tema"
+  },
+  "t_a14c1aff": {
+    "message": "Exportar este tema como plantilla"
+  },
+  "t_aa542ac4": {
+    "message": "Tema creado."
+  },
+  "t_28374c67": {
+    "message": "Tema no encontrado."
+  },
+  "t_58f9b07a": {
+    "message": "Ya hay otro tema con este nombre."
+  },
+  "t_12f136b4": {
+    "message": "No se pudo guardar el tema."
+  },
+  "t_be438d3c": {
+    "message": "Puede que el almacenamiento esté lleno: elimina un tema propio."
+  },
+  "t_d9b7c9f2": {
+    "message": "No hay ningún tema predefinido para crear la plantilla."
+  },
+  "t_0b6cefa2": {
+    "message": "La respuesta no contiene temas válidos."
+  },
+  "t_06fdeb50": {
+    "message": "No se pudo acceder a la URL."
+  },
+  "t_e06f506b": {
+    "message": "Revisa la URL o tu conexión."
+  },
+  "t_0f7c5b33": {
+    "message": "El archivo supera 1 MB"
+  },
+  "t_687a1780": {
+    "message": "Probablemente es el archivo equivocado: los temas suelen ocupar pocos KB. Comprueba que elegiste un archivo JSON de tema."
+  },
+  "t_a436a1dd": {
+    "message": "El navegador no permitió leer este archivo."
+  },
+  "t_ef7d4872": {
+    "message": "Ábrelo en un editor de texto y busca comas, comillas o corchetes que falten."
+  },
+  "t_631cba2a": {
+    "message": "Este archivo no es un tema. Se esperaba un objeto JSON con al menos los campos `name` y `vars`."
+  },
+  "t_c1f90115": {
+    "message": "Este archivo JSON no es un tema de WhatsApp Web Customizer: no tiene ni `name` ni `vars`. Descarga la plantilla de abajo para ver cómo es un archivo de tema."
+  },
+  "t_caa9fe9a": {
+    "message": "No se encontró `name`, así que se guardó como \"Imported theme\". Puedes cambiarle el nombre en el editor."
+  },
+  "t_a734168d": {
+    "message": "Falta el objeto `vars` con tus colores. Descarga la plantilla de abajo para ver la estructura esperada."
+  },
+  "t_bef5c11b": {
+    "message": "`vars` está vacío. Añade al menos un color `--...` (la plantilla los muestra todos)."
+  },
+  "t_97fb8383": {
+    "message": "`meta`, si existe, debe ser un objeto JSON. Elimínalo o reemplázalo por `{}`."
+  },
+  "t_e5b6ad74": {
+    "message": "Este tema se creó con una versión anterior; algunos detalles de degradado pueden haberse restablecido."
+  },
+  "t_529285be": {
+    "message": "Este archivo no es una definición de fuente. Se esperaba un objeto JSON con `name` y `font`."
+  },
+  "t_2b8ae93c": {
+    "message": "Bienvenido a WhatsApp Web"
+  },
+  "t_5ffe803b": {
+    "message": "¡Gracias por usar WhatsApp Web Customizer!"
+  },
+  "t_b7439042": {
+    "message": "Personaliza WhatsApp aquí →"
+  },
+  "t_08def692": {
+    "message": "Haz clic en el icono de la extensión en la barra de herramientas para cambiar temas, fuentes y fondos."
+  },
+  "t_43ee197c": {
+    "message": "¿Te gusta WhatsApp Web Customizer?"
+  },
+  "t_f78ce697": {
+    "message": "Tu reseña ayuda a otros a descubrir la extensión y nos motiva a seguir mejorándola."
+  },
+  "t_f4948c89": {
+    "message": "Escribir una reseña"
+  },
+  "t_8e2a66fb": {
+    "message": "No, gracias"
+  }
+}

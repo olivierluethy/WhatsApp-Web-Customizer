@@ -101,8 +101,8 @@ function applyWelcomeText(section, pos) {
       });
       return el;
     };
-    pill.appendChild(mk("h1", "custom-welcome-title", "Welcome To WhatsApp Web", "clamp(22px, 3vw, 38px)", "700", "#ffffff", "0"));
-    pill.appendChild(mk("h2", "custom-welcome-subtitle", "Thanks for using WhatsApp Web Customizer!", "clamp(14px, 1.6vw, 20px)", "400", "rgba(255,255,255,0.92)", "6px"));
+    pill.appendChild(mk("h1", "custom-welcome-title", (globalThis.WAC_T || String)("Welcome To WhatsApp Web"), "clamp(22px, 3vw, 38px)", "700", "#ffffff", "0"));
+    pill.appendChild(mk("h2", "custom-welcome-subtitle", (globalThis.WAC_T || String)("Thanks for using WhatsApp Web Customizer!"), "clamp(14px, 1.6vw, 20px)", "400", "rgba(255,255,255,0.92)", "6px"));
     wrap.appendChild(pill);
     section.appendChild(wrap);
   }

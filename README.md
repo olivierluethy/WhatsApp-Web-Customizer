@@ -17,6 +17,7 @@ Lightweight • Open Source • Privacy-First • No Tracking • Real-time Prev
 - 🧹 **Minimal Mode** — Hide Archive/Status/Channels for focused chatting
 - 🔒 **Privacy Blur** — Blur names, message previews, and photos; hide typing/recording status
 - ⚡ **Instant Changes** — Apply customizations live without reload
+- 🌍 **Your language** — English, Español, Português (Brasil) and Bahasa Indonesia, picked automatically from your browser
 
 ## Demo / Screenshots
 

@@ -1,0 +1,1004 @@
+{
+  "appName": {
+    "message": "WhatsApp Web Customizer – Tema, Font, Latar & Privasi"
+  },
+  "appDesc": {
+    "message": "Sesuaikan WhatsApp Web: tema, font, latar belakang, ukuran teks, dan buram privasi untuk nama, pratinjau & foto. Sumber terbuka."
+  },
+  "actionTitle": {
+    "message": "WhatsApp Web Customizer"
+  },
+  "t_4b058728": {
+    "message": "Pengaturan"
+  },
+  "t_1336b4d6": {
+    "message": "Buka pengaturan"
+  },
+  "t_58e096de": {
+    "message": "Tentang"
+  },
+  "t_5a05d9b5": {
+    "message": "Tampilan"
+  },
+  "t_28c5024a": {
+    "message": "Latar belakang"
+  },
+  "t_bf419633": {
+    "message": "Tema"
+  },
+  "t_3fd13a2c": {
+    "message": "Tipografi"
+  },
+  "t_4cb08905": {
+    "message": "Visibilitas"
+  },
+  "t_c42fcdbe": {
+    "message": "Tampilkan Status"
+  },
+  "t_f56a3c5c": {
+    "message": "Tampilkan Saluran"
+  },
+  "t_f57d273d": {
+    "message": "Tampilkan Komunitas"
+  },
+  "t_a5bd055d": {
+    "message": "Daftar chat"
+  },
+  "t_87d846f9": {
+    "message": "Tampilkan chat terkunci"
+  },
+  "t_616c6e0a": {
+    "message": "Tampilkan arsip"
+  },
+  "t_ebfa87e7": {
+    "message": "Privasi"
+  },
+  "t_60077919": {
+    "message": "Mode privasi (arahkan kursor untuk melihat)"
+  },
+  "t_f107c4eb": {
+    "message": "Pilih apa yang diburamkan"
+  },
+  "t_eac91313": {
+    "message": "Nama kontak"
+  },
+  "t_97266953": {
+    "message": "Foto profil"
+  },
+  "t_722044ef": {
+    "message": "Pratinjau daftar chat"
+  },
+  "t_3699d14d": {
+    "message": "Pesan di chat yang terbuka"
+  },
+  "t_376e387e": {
+    "message": "Sembunyikan status “mengetik…” dan “merekam…”"
+  },
+  "t_18a43c5b": {
+    "message": "Statis"
+  },
+  "t_c17999dc": {
+    "message": "Animasi"
+  },
+  "t_8b242db1": {
+    "message": "Baru"
+  },
+  "t_0f0742be": {
+    "message": "✨ Coba latar"
+  },
+  "t_96c63e9c": {
+    "message": "— wallpaper hidup di belakang chat Anda."
+  },
+  "t_0e4e9f5a": {
+    "message": "Tunjukkan"
+  },
+  "t_18ba157c": {
+    "message": "Tutup petunjuk"
+  },
+  "t_fc3121d8": {
+    "message": "Area latar belakang"
+  },
+  "t_c150f03c": {
+    "message": "Setiap kotak mengatur satu bagian WhatsApp Web. Klik kotak untuk memilih gambarnya."
+  },
+  "t_3935d531": {
+    "message": "Pilih latar tampilan chat"
+  },
+  "t_645300ec": {
+    "message": "Tampilan chat"
+  },
+  "t_759bf05d": {
+    "message": "Di belakang percakapan yang terbuka"
+  },
+  "t_c2ae21e1": {
+    "message": "Ketuk untuk mengubah"
+  },
+  "t_b8b3929a": {
+    "message": "Pilih latar daftar chat"
+  },
+  "t_2590b93d": {
+    "message": "Daftar chat"
+  },
+  "t_3f9b42ee": {
+    "message": "Panel samping dengan semua percakapan"
+  },
+  "t_21ec023e": {
+    "message": "Pilih latar bilah navigasi"
+  },
+  "t_7d7cf0b5": {
+    "message": "Bilah navigasi"
+  },
+  "t_04fe24ff": {
+    "message": "Kolom ikon tipis di paling kiri"
+  },
+  "t_942d1afc": {
+    "message": "Pilih latar layar sambutan"
+  },
+  "t_c3c41b8d": {
+    "message": "Layar sambutan"
+  },
+  "t_ecfa1cbe": {
+    "message": "Sebelum chat dibuka"
+  },
+  "t_7db0a16d": {
+    "message": "Layar sambutan"
+  },
+  "t_6836d247": {
+    "message": "Sembunyikan kartu unduhan dan pintasan WhatsApp"
+  },
+  "t_be8adcd9": {
+    "message": "Posisi teks sambutan"
+  },
+  "t_099b73dc": {
+    "message": "Atas"
+  },
+  "t_4b9fbea4": {
+    "message": "Tengah"
+  },
+  "t_22b5f34a": {
+    "message": "Bawah"
+  },
+  "t_3c2dfe59": {
+    "message": "Disembunyikan"
+  },
+  "t_9c1b2739": {
+    "message": "Latar animasi"
+  },
+  "t_beb5bad9": {
+    "message": "Pilih animasi untuk diputar di belakang WhatsApp Web. Hanya satu yang berjalan sekaligus."
+  },
+  "t_990de47d": {
+    "message": "Buat"
+  },
+  "t_9bf513fe": {
+    "message": "Kelola"
+  },
+  "t_40f9e16e": {
+    "message": "Kembalikan WhatsApp ke tema bawaan"
+  },
+  "t_06c0cd37": {
+    "message": "↺ Kembalikan ke bawaan"
+  },
+  "t_190485cd": {
+    "message": "Arahkan kursor ke"
+  },
+  "t_61c9abb7": {
+    "message": "tema untuk melihat pratinjaunya langsung di WhatsApp;"
+  },
+  "t_5c7ea86f": {
+    "message": "klik"
+  },
+  "t_7bb3fe59": {
+    "message": "untuk menerapkan. Gunakan"
+  },
+  "t_9c3a0011": {
+    "message": "untuk mengimpor milik Anda, atau"
+  },
+  "t_8ce21043": {
+    "message": "untuk kembali ke tampilan bawaan WhatsApp kapan saja."
+  },
+  "t_90f56798": {
+    "message": "Menemukan tampilan yang Anda suka?"
+  },
+  "t_5007f704": {
+    "message": "Simpan sebagai tema kustom agar tinggal sekali ketuk lain kali."
+  },
+  "t_aa7f9dff": {
+    "message": "Kurang suka tampilannya?"
+  },
+  "t_af0927da": {
+    "message": "Simpan titik awal dulu, atau jelajahi preset — tampilan berikutnya tinggal sekali ketuk."
+  },
+  "t_9af823f1": {
+    "message": "Simpan tema ini"
+  },
+  "t_265915f3": {
+    "message": "Tutup"
+  },
+  "t_5a9b5765": {
+    "message": "Tutup pemberitahuan"
+  },
+  "t_e8511c37": {
+    "message": "Preset"
+  },
+  "t_9525b78e": {
+    "message": "Kustom"
+  },
+  "t_c91eb13e": {
+    "message": "Preset"
+  },
+  "t_e81049fc": {
+    "message": "Tema baru"
+  },
+  "t_96005617": {
+    "message": "Belum ada tema kustom"
+  },
+  "t_090dbd84": {
+    "message": "Buat tema pertama Anda agar WhatsApp Web terasa milik Anda."
+  },
+  "t_65b6e90f": {
+    "message": "Buat tema pertama Anda"
+  },
+  "t_693b33a0": {
+    "message": "Jenis font"
+  },
+  "t_3c0d4240": {
+    "message": "Kelola font"
+  },
+  "t_0215fa54": {
+    "message": "Kembalikan WhatsApp ke font bawaan"
+  },
+  "t_666ec477": {
+    "message": "font untuk melihat pratinjaunya langsung di WhatsApp;"
+  },
+  "t_8ab22b4f": {
+    "message": "untuk menerapkan. Gunakan Kelola font untuk mengunggah font Anda atau memuatnya dari URL, atau"
+  },
+  "t_3248ef01": {
+    "message": "Ukuran teks"
+  },
+  "t_2636ceeb": {
+    "message": "Perbesar atau perkecil teks WhatsApp Web"
+  },
+  "t_0ac8a560": {
+    "message": "Atur ulang"
+  },
+  "t_14205a4a": {
+    "message": "Font baru"
+  },
+  "t_01ab6fad": {
+    "message": "Belum ada font kustom"
+  },
+  "t_80f3e9ea": {
+    "message": "Unggah font, muat dari URL, atau buat dari Google Font."
+  },
+  "t_8d85f12a": {
+    "message": "Tambahkan font pertama Anda"
+  },
+  "t_7b5fea5e": {
+    "message": "Proyek"
+  },
+  "t_9183833d": {
+    "message": "WhatsApp Web Customizer bersifat sumber terbuka. Issue dan pull request dipersilakan."
+  },
+  "t_857ad375": {
+    "message": "Lihat kode proyek ini di GitHub"
+  },
+  "t_0cd01646": {
+    "message": "Gabung ke server Discord kami"
+  },
+  "t_3055fe22": {
+    "message": "Masukan"
+  },
+  "t_842d9929": {
+    "message": "Laporkan bug"
+  },
+  "t_53739778": {
+    "message": "Usulkan fitur"
+  },
+  "t_a0f76e70": {
+    "message": "Pratinjau tertunda"
+  },
+  "t_573d5c21": {
+    "message": "Pratinjau:"
+  },
+  "t_f57c89d7": {
+    "message": "ada pratinjau yang belum disimpan"
+  },
+  "t_643d2a3e": {
+    "message": "Terapkan keduanya"
+  },
+  "t_a5822da3": {
+    "message": "Batalkan"
+  },
+  "t_ca77bbdb": {
+    "message": "Terapkan"
+  },
+  "t_94579c38": {
+    "message": "Pilih gambar"
+  },
+  "t_aa3b30bc": {
+    "message": "Kelola gambar"
+  },
+  "t_4d2d5d68": {
+    "message": "Simpan"
+  },
+  "t_74119e7f": {
+    "message": "Menyimpan…"
+  },
+  "t_24a02503": {
+    "message": "Tanpa gambar"
+  },
+  "t_304ff7fb": {
+    "message": "Tidak ada"
+  },
+  "t_35afca3b": {
+    "message": "Batal"
+  },
+  "t_dbe9b7e2": {
+    "message": "Pilih tampilan Anda"
+  },
+  "t_9d12c900": {
+    "message": "Sekali ketuk menerapkan tema ke WhatsApp Web. Anda bisa mengubah atau mengatur ulang kapan saja."
+  },
+  "t_cd86acc3": {
+    "message": "Tutup"
+  },
+  "t_7bfa4a05": {
+    "message": "Mungkin nanti"
+  },
+  "t_697496a1": {
+    "message": "Hapus latar animasi"
+  },
+  "t_05fc4466": {
+    "message": "Nonaktifkan animasi"
+  },
+  "t_ad7b7453": {
+    "message": "Bawaan"
+  },
+  "t_cc897c77": {
+    "message": "Pilih gambar dulu, lalu ketuk Simpan."
+  },
+  "t_548b6b6d": {
+    "message": "Gambar itu tidak bisa dimuat — situsnya memblokir akses. Unggah dari perangkat Anda lewat “Kelola gambar”."
+  },
+  "t_854d8963": {
+    "message": "Ruang untuk latar penuh. Hapus salah satu gambar lalu coba lagi."
+  },
+  "t_14c0deb0": {
+    "message": "Tautan itu bukan gambar. Coba tautan lain."
+  },
+  "t_ce076161": {
+    "message": "Gambar itu gagal diunduh (server mengembalikan galat). Coba gambar lain."
+  },
+  "t_73098c0c": {
+    "message": "Latar itu gagal dipasang. Silakan coba gambar lain."
+  },
+  "t_fc3af60b": {
+    "message": "WhatsApp Customizer — Pengaturan"
+  },
+  "t_76291467": {
+    "message": "Tentang data penggunaan"
+  },
+  "t_2cfab10d": {
+    "message": "Ekstensi ini mengirim statistik penggunaan anonim agar kami tahu fitur mana yang penting dan mana yang dihentikan. Peristiwa dikirim ke PostHog di server UE ("
+  },
+  "t_ac8466b1": {
+    "message": ") melalui HTTPS. Geolokasi berbasis IP dinonaktifkan di tingkat proyek, dan IP Anda tidak disimpan bersama peristiwa Anda."
+  },
+  "t_fe5bd428": {
+    "message": "Dikumpulkan"
+  },
+  "t_b9c804f7": {
+    "message": "Fitur kustomisasi yang Anda gunakan (nama peristiwa + metadata kategori)"
+  },
+  "t_3b556880": {
+    "message": "Jumlah (mis. banyaknya tema kustom yang disimpan)"
+  },
+  "t_7ed95d9c": {
+    "message": "Versi ekstensi dan bahasa browser Anda"
+  },
+  "t_38e8713f": {
+    "message": "ID anonim di bawah ini"
+  },
+  "t_d7087ca6": {
+    "message": "Tidak pernah dikumpulkan"
+  },
+  "t_bc457d8e": {
+    "message": "Pesan atau apa pun yang Anda ketik di WhatsApp"
+  },
+  "t_7d19bb9f": {
+    "message": "Nama kontak, nomor telepon, foto profil"
+  },
+  "t_80e953f8": {
+    "message": "Nama grup atau daftar anggota"
+  },
+  "t_83650ce3": {
+    "message": "Kata kunci pencarian atau judul chat"
+  },
+  "t_9799407c": {
+    "message": "ID anonim Anda"
+  },
+  "t_ce7194f6": {
+    "message": "ID acak ini dibuat secara lokal dan merupakan satu-satunya pengenal pada peristiwa Anda. Sertakan dalam permintaan penghapusan agar kami bisa menghapus data Anda (GDPR / FADP Swiss — hak untuk dihapus)."
+  },
+  "t_658f3664": {
+    "message": "Salin"
+  },
+  "t_8dc21305": {
+    "message": "Tersalin"
+  },
+  "t_37cb16ff": {
+    "message": "Kebijakan privasi"
+  },
+  "t_c34b4d88": {
+    "message": "Detail lengkap:"
+  },
+  "t_0f6700df": {
+    "message": "kebijakan privasi"
+  },
+  "t_a90bc229": {
+    "message": "WhatsApp Customizer – Pengelola gambar"
+  },
+  "t_f950d2fd": {
+    "message": "Pengelola gambar"
+  },
+  "t_fa5ba024": {
+    "message": "Unggah, tambahkan lewat URL, dan kelola latar yang dipakai WhatsApp Web Customizer."
+  },
+  "t_ec9ca41e": {
+    "message": "Unggah dari perangkat"
+  },
+  "t_3f925681": {
+    "message": "Letakkan gambar di sini atau"
+  },
+  "t_b4e66d96": {
+    "message": "klik untuk menelusuri"
+  },
+  "t_62dd395f": {
+    "message": "JPG, PNG, WEBP, GIF — maks. 8 MB per file"
+  },
+  "t_ee44e5ed": {
+    "message": "Tambah lewat URL"
+  },
+  "t_9dc3aa14": {
+    "message": "Tambah"
+  },
+  "t_05223031": {
+    "message": "Ditambahkan."
+  },
+  "t_27ad7c16": {
+    "message": "Tempel dari papan klip"
+  },
+  "t_cb87aa61": {
+    "message": "Pustaka gambar"
+  },
+  "t_75afe364": {
+    "message": "Semua"
+  },
+  "t_69823207": {
+    "message": "Bawaan"
+  },
+  "t_3a7edf2d": {
+    "message": "Diunggah"
+  },
+  "t_d5cc8008": {
+    "message": "Dari URL"
+  },
+  "t_bfce9925": {
+    "message": "Dinonaktifkan"
+  },
+  "t_547f2b37": {
+    "message": "Hapus gambar ini"
+  },
+  "t_0ff87f71": {
+    "message": "Pulihkan"
+  },
+  "t_5a637736": {
+    "message": "Pulihkan gambar ini"
+  },
+  "t_950aed7a": {
+    "message": "Belum ada gambar di tampilan ini."
+  },
+  "t_9c425d0c": {
+    "message": "Gambar disembunyikan. Gunakan filter Dinonaktifkan untuk memulihkannya."
+  },
+  "t_0d6b88cb": {
+    "message": "Gambar dihapus."
+  },
+  "t_680d0932": {
+    "message": "Gambar dipulihkan."
+  },
+  "t_16000ab5": {
+    "message": "Memproses gambar dari papan klip…"
+  },
+  "t_902b51b7": {
+    "message": "URL ditempel dari papan klip."
+  },
+  "t_b5a79a92": {
+    "message": "Tidak ada gambar yang bisa dipakai di papan klip."
+  },
+  "t_c5f1e7a8": {
+    "message": "Akses papan klip ditolak atau tidak didukung."
+  },
+  "t_b76da54a": {
+    "message": "Masukkan URL gambar."
+  },
+  "t_90761e1a": {
+    "message": "Itu sepertinya bukan URL yang valid."
+  },
+  "t_d5fa24df": {
+    "message": "Hanya URL http(s) yang didukung."
+  },
+  "t_86e014ba": {
+    "message": "Gagal mengambil gambar."
+  },
+  "t_ede96743": {
+    "message": "Beberapa situs memblokir unduhan. Coba simpan gambarnya lalu unggah dari perangkat Anda."
+  },
+  "t_75481cb3": {
+    "message": "Gagal membaca file."
+  },
+  "t_0576ac4b": {
+    "message": "Mengalihkan…"
+  },
+  "t_3e279b0b": {
+    "message": "WhatsApp Customizer – Pengelola font"
+  },
+  "t_92c9940f": {
+    "message": "Pengelola font"
+  },
+  "t_39bb5ae5": {
+    "message": "Unggah, impor, buat, dan ganti font kustom WhatsApp Web."
+  },
+  "t_1961d4ef": {
+    "message": "+ Buat font"
+  },
+  "t_4d8655ba": {
+    "message": "+ Buat"
+  },
+  "t_c84668ba": {
+    "message": "Unggah file font"
+  },
+  "t_1459476d": {
+    "message": "Letakkan file font di sini atau"
+  },
+  "t_dea771e5": {
+    "message": ".woff2, .woff, .ttf, .otf — maks. 5 MB per file (atau .json definisi font)"
+  },
+  "t_bd390d29": {
+    "message": "Unduh templat"
+  },
+  "t_cec5a89e": {
+    "message": "Templat diunduh."
+  },
+  "t_280762dc": {
+    "message": "JSON definisi font yang siap diedit."
+  },
+  "t_0944f3aa": {
+    "message": "Apa yang bisa saya tambahkan di sini?"
+  },
+  "t_d5780dbe": {
+    "message": "Muat dari URL"
+  },
+  "t_aedfdc23": {
+    "message": "Nama tampilan (opsional)"
+  },
+  "t_90b94023": {
+    "message": "Tempel tautan langsung ke file font (berakhiran"
+  },
+  "t_29d7a2d8": {
+    "message": ", atau"
+  },
+  "t_d9381736": {
+    "message": ") — misalnya URL"
+  },
+  "t_1c7845e5": {
+    "message": "dari Google Fonts. Font dimuat dari URL tersebut setiap kali WhatsApp Web dibuka. Tidak punya tautan? Gunakan"
+  },
+  "t_826f7f7c": {
+    "message": "Unggah"
+  },
+  "t_60347664": {
+    "message": "di atas untuk menambahkan file font dari komputer Anda."
+  },
+  "t_ad582718": {
+    "message": "Font kustom"
+  },
+  "t_d489f708": {
+    "message": "Unggah file font, muat dari URL, atau buat dari Google Font."
+  },
+  "t_8982f2c8": {
+    "message": "Unggah font"
+  },
+  "t_883a8808": {
+    "message": "Font preset"
+  },
+  "t_bfb705af": {
+    "message": "Bawaan — tidak bisa dihapus"
+  },
+  "t_1b13008e": {
+    "message": "Buat font"
+  },
+  "t_57990c6a": {
+    "message": "Edit font"
+  },
+  "t_24746aec": {
+    "message": "Tutup editor"
+  },
+  "t_0fe07306": {
+    "message": "Nama"
+  },
+  "t_9f906874": {
+    "message": "Font saya"
+  },
+  "t_fd4d24fc": {
+    "message": "mis. Roboto"
+  },
+  "t_4d68b1c4": {
+    "message": "Untuk Google Font, ketik nama persisnya (mis. “Open Sans”). Font dimuat otomatis dari Google Fonts."
+  },
+  "t_5e8479db": {
+    "message": "Cadangan"
+  },
+  "t_a4bb83fe": {
+    "message": "Sans-serif"
+  },
+  "t_a8216216": {
+    "message": "Serif"
+  },
+  "t_ea8c5a04": {
+    "message": "Monospace"
+  },
+  "t_fdda4cf7": {
+    "message": "Pratinjau"
+  },
+  "t_f5b3839d": {
+    "message": "Muharjo seorang xenofobia universal yang takut pada warga jazirah — 1234567890"
+  },
+  "t_9c5a5921": {
+    "message": "Duplikat sebagai kustom"
+  },
+  "t_de5023ac": {
+    "message": "Edit font ini"
+  },
+  "t_2905c1c3": {
+    "message": "Hapus font ini"
+  },
+  "t_da4f1f09": {
+    "message": "Font dihapus."
+  },
+  "t_d34e3b73": {
+    "message": "Font diperbarui."
+  },
+  "t_2a8b2eda": {
+    "message": "Font dibuat."
+  },
+  "t_e5d057a1": {
+    "message": "Font tidak ditemukan."
+  },
+  "t_ec7a8126": {
+    "message": "File diunggah (tertanam)"
+  },
+  "t_d21614a1": {
+    "message": "Dimuat dari URL"
+  },
+  "t_1bb6f30e": {
+    "message": "Font disimpan di dalam ekstensi. Ganti nama atau cadangannya di sini."
+  },
+  "t_c813a70f": {
+    "message": "Nama wajib diisi."
+  },
+  "t_a3001566": {
+    "message": "Nama maksimal 40 karakter."
+  },
+  "t_48acaa6f": {
+    "message": "Masukkan nama keluarga Google Font."
+  },
+  "t_75e6a66b": {
+    "message": "Nama keluarga font wajib diisi."
+  },
+  "t_0896a66a": {
+    "message": "Nama ini sudah dipakai font lain."
+  },
+  "t_3a525612": {
+    "message": "Penyimpanan penuh. Hapus beberapa font lalu coba lagi."
+  },
+  "t_63344f06": {
+    "message": "Gagal menyimpan. Silakan coba lagi."
+  },
+  "t_8e9f9986": {
+    "message": "File tidak bisa dibaca."
+  },
+  "t_eea4283e": {
+    "message": "File ini bukan JSON yang valid."
+  },
+  "t_a741cbb0": {
+    "message": "Buka di editor teks dan periksa apakah ada koma atau tanda kutip yang hilang."
+  },
+  "t_5626d17a": {
+    "message": "Font gagal disimpan."
+  },
+  "t_debb3837": {
+    "message": "Penyimpanan mungkin penuh — hapus font kustom lalu coba lagi."
+  },
+  "t_7ffa6aa4": {
+    "message": "Jenis file tidak didukung."
+  },
+  "t_e2e2517c": {
+    "message": "Unggah file font .woff2, .woff, .ttf, atau .otf (atau .json definisi font)."
+  },
+  "t_525bdd5b": {
+    "message": "File lebih besar dari 5 MB."
+  },
+  "t_dd5627d6": {
+    "message": "Sebagian besar font web jauh di bawah 1 MB — coba versi .woff2 dari font ini."
+  },
+  "t_9ae828e2": {
+    "message": "Gagal menambahkan — lihat masalah di bawah."
+  },
+  "t_0d3e81a2": {
+    "message": "Gagal mengimpor — lihat masalah di bawah."
+  },
+  "t_5a060305": {
+    "message": "Impor gagal. Lihat detail di bawah."
+  },
+  "t_d13a23cd": {
+    "message": "Masukkan URL terlebih dahulu."
+  },
+  "t_d5fdca60": {
+    "message": "Gagal menyimpan — penyimpanan mungkin penuh."
+  },
+  "t_ab973049": {
+    "message": "WhatsApp Customizer – Pengelola tema"
+  },
+  "t_ad3975f5": {
+    "message": "Pengelola tema"
+  },
+  "t_52d3f0b1": {
+    "message": "Buat, impor, kelola, dan ganti tema kustom WhatsApp Web."
+  },
+  "t_dd1e48f7": {
+    "message": "+ Buat tema"
+  },
+  "t_1d836ada": {
+    "message": "Impor dari file"
+  },
+  "t_cbe68b09": {
+    "message": "Letakkan file JSON tema di sini atau"
+  },
+  "t_fd1f97cb": {
+    "message": "Satu tema atau daftar tema — maks. 1 MB"
+  },
+  "t_ce3caf37": {
+    "message": "JSON tema yang siap diedit."
+  },
+  "t_1a5569bb": {
+    "message": "Seperti apa file tema itu?"
+  },
+  "t_6cc0b665": {
+    "message": "Impor dari URL"
+  },
+  "t_533a3183": {
+    "message": "Ambil"
+  },
+  "t_a8b6be89": {
+    "message": "Mengambil…"
+  },
+  "t_72067ae8": {
+    "message": "Tema kustom"
+  },
+  "t_79fb5990": {
+    "message": "Ekspor semua"
+  },
+  "t_85dd1874": {
+    "message": "Buat tema pertama Anda, atau impor dari file JSON."
+  },
+  "t_2e7bb672": {
+    "message": "Impor tema"
+  },
+  "t_3d5a65b8": {
+    "message": "Tema preset"
+  },
+  "t_73759328": {
+    "message": "Buat tema"
+  },
+  "t_dc775b0e": {
+    "message": "Tema saya"
+  },
+  "t_3228be42": {
+    "message": "Tampilkan nama variabel CSS (lanjutan)"
+  },
+  "t_25bb4ed1": {
+    "message": "Warna"
+  },
+  "t_3e142d5e": {
+    "message": "Teks"
+  },
+  "t_213d9263": {
+    "message": "Gelembung pesan"
+  },
+  "t_f8aa070c": {
+    "message": "Latar utama"
+  },
+  "t_44042b6f": {
+    "message": "Tampilan memuat"
+  },
+  "t_6e38ff95": {
+    "message": "Lainnya"
+  },
+  "t_dcb3a5b0": {
+    "message": "Gunakan warna yang sama untuk semua latar utama"
+  },
+  "t_25cd7546": {
+    "message": "Gunakan warna yang sama untuk semua tampilan memuat"
+  },
+  "t_1ccc9edf": {
+    "message": "Warna dasar"
+  },
+  "t_51fadaa5": {
+    "message": "Balik"
+  },
+  "t_56fbec94": {
+    "message": "Solid"
+  },
+  "t_de1f0406": {
+    "message": "Opasitas"
+  },
+  "t_0bcc6aef": {
+    "message": "Opasitas di ujung yang terlihat"
+  },
+  "t_bdd38434": {
+    "message": "Pilih warna"
+  },
+  "t_ba4f6530": {
+    "message": "Teks tautan"
+  },
+  "t_1ea06388": {
+    "message": "Teks penting"
+  },
+  "t_39ebf89e": {
+    "message": "Teks kotak tulis"
+  },
+  "t_fe88e6ba": {
+    "message": "Warna tanda dibaca"
+  },
+  "t_ca232c49": {
+    "message": "Gelembung masuk"
+  },
+  "t_2e8a7be3": {
+    "message": "Gelembung keluar"
+  },
+  "t_8edc6a08": {
+    "message": "Latar utama (dasar)"
+  },
+  "t_2f32d09a": {
+    "message": "Bilah gulir"
+  },
+  "t_0c98b5c8": {
+    "message": "Latar — atas"
+  },
+  "t_55a340fd": {
+    "message": "Latar — bawah"
+  },
+  "t_2b6df602": {
+    "message": "Latar — diagonal"
+  },
+  "t_91129024": {
+    "message": "Latar — diagonal (alt.)"
+  },
+  "t_a7805b5b": {
+    "message": "Layar memuat (besar)"
+  },
+  "t_0d3c5f59": {
+    "message": "Layar memuat (samping)"
+  },
+  "t_fe245bab": {
+    "message": "Item chat saat memuat"
+  },
+  "t_6a0f7d93": {
+    "message": "Item chat saat memuat (alt.)"
+  },
+  "t_dd8780e5": {
+    "message": "Item chat saat memuat (atas)"
+  },
+  "t_8aa06df6": {
+    "message": "Edit tema ini"
+  },
+  "t_462e1923": {
+    "message": "Hapus tema ini"
+  },
+  "t_cfac21e8": {
+    "message": "Ekspor tema ini"
+  },
+  "t_a14c1aff": {
+    "message": "Ekspor preset ini sebagai templat"
+  },
+  "t_aa542ac4": {
+    "message": "Tema dibuat."
+  },
+  "t_28374c67": {
+    "message": "Tema tidak ditemukan."
+  },
+  "t_58f9b07a": {
+    "message": "Nama ini sudah dipakai tema lain."
+  },
+  "t_12f136b4": {
+    "message": "Tema gagal disimpan."
+  },
+  "t_be438d3c": {
+    "message": "Penyimpanan mungkin penuh — coba hapus tema kustom."
+  },
+  "t_d9b7c9f2": {
+    "message": "Tidak ada preset untuk dijadikan dasar templat."
+  },
+  "t_0b6cefa2": {
+    "message": "Tidak ada tema yang valid dalam respons."
+  },
+  "t_06fdeb50": {
+    "message": "URL tidak dapat dijangkau."
+  },
+  "t_e06f506b": {
+    "message": "Periksa URL atau jaringan Anda."
+  },
+  "t_0f7c5b33": {
+    "message": "File lebih besar dari 1 MB"
+  },
+  "t_687a1780": {
+    "message": "Kemungkinan file yang salah — tema biasanya hanya beberapa KB. Pastikan Anda memilih file JSON tema."
+  },
+  "t_a436a1dd": {
+    "message": "Browser menolak membaca file ini."
+  },
+  "t_ef7d4872": {
+    "message": "Buka di editor teks dan cari koma, tanda kutip, atau kurung yang hilang."
+  },
+  "t_631cba2a": {
+    "message": "File ini bukan objek tema. Diharapkan objek JSON dengan setidaknya kolom `name` dan `vars`."
+  },
+  "t_c1f90115": {
+    "message": "File JSON ini bukan tema WhatsApp Web Customizer: tidak ada `name` maupun objek `vars`. Unduh templat di bawah untuk melihat bentuk file tema."
+  },
+  "t_caa9fe9a": {
+    "message": "`name` tidak ditemukan, jadi disimpan sebagai \"Imported theme\". Anda bisa menggantinya di editor."
+  },
+  "t_a734168d": {
+    "message": "Objek `vars` yang berisi pengaturan warna tidak ada. Unduh templat di bawah untuk melihat bentuk yang diharapkan."
+  },
+  "t_bef5c11b": {
+    "message": "`vars` kosong. Tambahkan setidaknya satu pengaturan warna `--...` (templat mencantumkan semuanya)."
+  },
+  "t_97fb8383": {
+    "message": "`meta`, jika ada, harus berupa objek JSON. Hapus atau ganti dengan `{}`."
+  },
+  "t_e5b6ad74": {
+    "message": "Tema ini dibuat di versi lama; beberapa detail gradien mungkin telah diatur ulang."
+  },
+  "t_529285be": {
+    "message": "File ini bukan definisi font. Diharapkan objek JSON dengan `name` dan `font`."
+  },
+  "t_2b8ae93c": {
+    "message": "Selamat datang di WhatsApp Web"
+  },
+  "t_5ffe803b": {
+    "message": "Terima kasih telah menggunakan WhatsApp Web Customizer!"
+  },
+  "t_b7439042": {
+    "message": "Sesuaikan WhatsApp di sini →"
+  },
+  "t_08def692": {
+    "message": "Klik ikon ekstensi di toolbar untuk mengganti tema, font, dan latar belakang."
+  },
+  "t_43ee197c": {
+    "message": "Suka dengan WhatsApp Web Customizer?"
+  },
+  "t_f78ce697": {
+    "message": "Ulasan Anda membantu orang lain menemukan ekstensi ini dan memotivasi kami untuk terus memperbaikinya."
+  },
+  "t_f4948c89": {
+    "message": "Tulis ulasan"
+  },
+  "t_8e2a66fb": {
+    "message": "Tidak, terima kasih"
+  }
+}
