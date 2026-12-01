@@ -21,9 +21,18 @@ src/
   popup/                  toolbar popup (popup.html + its scripts)
   pages/                  full-tab pages: options, themes, fonts, images, uninstall
 tools/check-paths.js      verifies every referenced file exists
+tools/i18n-build.js       builds _locales/* from tools/i18n/translations.json
+_locales/                 generated translations (en, es, pt_BR, id) — don't edit by hand
 ```
 
 Content script load order is defined in `manifest.json` and matters: the
 `*-presets.js` files define globals the `*-content.js` files read.
 
 After moving or renaming a file, run `node tools/check-paths.js`.
+
+## Translations
+
+UI text is translated at runtime by `src/shared/i18n.js`, keyed by the English
+text. To add or change a string: edit `tools/i18n/translations.json`, then run
+`node tools/i18n-build.js` (it also lists HTML text that has no translation
+yet). In scripts, wrap new English UI text in `WAC_T("...")`.

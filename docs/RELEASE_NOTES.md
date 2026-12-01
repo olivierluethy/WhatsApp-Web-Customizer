@@ -1,5 +1,40 @@
 # Release Notes
 
+## 1.3.0 — Usage-data cleanup and translations (es, pt-BR, id)
+
+**Why:** the November 2026 PostHog export (~2,200 users who loaded WhatsApp
+Web, 30 days) showed several features with very low retained use, two
+avoidable error sources, and that 40% of users run a non-English browser
+(Spanish 16%, Portuguese 8%, Indonesian 6%).
+
+- **Translations** (`feat`): the extension is now available in Spanish,
+  Brazilian Portuguese and Indonesian, picked automatically from the browser
+  language (English fallback). Popup, theme/font/image managers, options page,
+  welcome text, first-run hint and review prompt are translated; the store
+  name/description are localised via `_locales`. Source of truth:
+  `tools/i18n/translations.json` → `node tools/i18n-build.js`.
+- **Removed** (`refactor!`): pin button on chat rows (1.8% active), the extra
+  "new conversation" button (3.4% active; WhatsApp has its own), font export
+  (6 users), and the two least-kept animated backgrounds (Animated Gradient,
+  Lava Lamp).
+- **Simplified Privacy** (`feat`): one Privacy Mode switch with an optional
+  "Choose what gets blurred" section, replacing a blunt Privacy Mode plus four
+  separate blur switches that overlapped. "Hide typing" and "Hide recording"
+  are one switch now. A one-time migration in `background.js` keeps every
+  user's current behaviour.
+- **Fixed background failures** (`fix`): all 353 failed background saves
+  (134 users) were network/CORS errors on remotely hosted preset images. The
+  Unsplash/picsum presets are now bundled in `assets/images/predefined/`.
+- **Theme import** (`fix`): a JSON that isn't a theme now gets one clear
+  message instead of two technical errors (647 rejections from one such file);
+  themes without a name are imported as "Imported theme"; `{ "themes": [...] }`
+  wrappers are accepted.
+- **Analytics** (`fix`): no flush attempts while the browser is offline.
+- **Community fixes merged** from Prashant-modder: project restructure into
+  `src/` + `assets/`, slot images showing through themes, welcome-screen text
+  position/hide options, input-line and scrollbar fixes.
+- Version bumped 1.2.0 → 1.3.0.
+
 ## 1.2.0 — Remove Quick Replies; lead with Privacy
 
 **Why:** only 2.6% of users (19/730) ever created/edited/deleted a quick reply,
